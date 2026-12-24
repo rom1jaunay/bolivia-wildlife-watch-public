@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.871946997495207,
+          44.29887361861906
+        ]
+      },
+      "properties": {
+        "name": "araa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.74198631921395,
+          18.00377226072309
+        ]
+      },
+      "properties": {
+        "name": "Especie desconocida"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.14892919537569071,
+          45.40202546787057
+        ]
+      },
+      "properties": {
+        "name": "test"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.840548035829221,
+          44.28904385567521
+        ]
+      },
+      "properties": {
+        "name": "tester"
+      }
+    }
+  ]
+}
