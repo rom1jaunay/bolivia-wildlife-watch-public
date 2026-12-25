@@ -24,7 +24,8 @@
         ]
       },
       "properties": {
-        "name": "Especie desconocida"
+        "name": "Especie desconocida",
+        "date": "2026-06-01"
       }
     },
     {
@@ -37,7 +38,8 @@
         ]
       },
       "properties": {
-        "name": "test"
+        "name": "test",
+        "date": "2026-06-01"
       }
     },
     {
@@ -50,7 +52,8 @@
         ]
       },
       "properties": {
-        "name": "tester"
+        "name": "tester",
+        "date": "2026-07-01"
       }
     }
   ]
