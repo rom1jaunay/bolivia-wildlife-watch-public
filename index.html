@@ -18,12 +18,18 @@
   background:
     linear-gradient(rgba(20, 45, 28, 0.40), rgba(20, 45, 28, 0.40)),
     url("for%C3%AAt.jpeg") center / cover no-repeat;
-  z-index: -1;
+  z-index: 0;
+  pointer-events: none;
 }
 
 body {
   position: relative;
   isolation: isolate;
+}
+
+body > :not(.hero-background) {
+  position: relative;
+  z-index: 1;
 }
 <style>
   .hero-background {
