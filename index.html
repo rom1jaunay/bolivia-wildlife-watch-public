@@ -102,22 +102,25 @@
     }
 
     .button {
-      display: inline-block;
-      padding: 14px 24px;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: bold;
-      color: white;
-      background: #386c48;
-    }
+  display: inline-block;
+  padding: 15px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+  background: #386c48;
+  transition: background 0.2s, transform 0.2s;
+}
 
-    .button.secondary {
-      background: #a16b37;
-    }
+.button.secondary {
+  background: #a16b37;
+}
 
-    .button:hover {
-      opacity: 0.88;
-    }
+.button:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
 
     .language {
       background: white;
