@@ -8,7 +8,23 @@
   <title>OFSB - Observatorio de Fauna Silvestre de Bolivia</title>
   
  <title>OFSB - Observatorio de Fauna Silvestre de Bolivia</title>
+/* Imagen de fondo de la portada */
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 480px;
+  background:
+    linear-gradient(rgba(20, 45, 28, 0.40), rgba(20, 45, 28, 0.40)),
+    url("for%C3%AAt.jpeg") center / cover no-repeat;
+  z-index: -1;
+}
 
+body {
+  position: relative;
+  isolation: isolate;
+}
 <style>
   .hero-background {
     position: absolute;
@@ -207,7 +223,7 @@
 </head>
 
 <body>
-
+<div class="hero-background"></div>
 
   <img src="logo-ofsb.png" alt="Logo OFSB" class="logo">
   <nav class="menu">
