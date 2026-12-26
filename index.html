@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,59 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="OFSB - Observatorio de Fauna Silvestre de Bolivia. Observación y protección de la fauna silvestre.">
   <title>OFSB - Observatorio de Fauna Silvestre de Bolivia</title>
-  
- <title>OFSB - Observatorio de Fauna Silvestre de Bolivia</title>
-/* Imagen de fondo de la portada */
-.hero-background {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 480px;
-  background:
-    linear-gradient(rgba(20, 45, 28, 0.40), rgba(20, 45, 28, 0.40)),
-    url("foret.jpeg") center / cover no-repeat;
-  z-index: 0;
-  pointer-events: none;
-}
 
-body {
-  position: relative;
-  isolation: isolate;
-}
-
-body > :not(.hero-background) {
-  position: relative;
-  z-index: 1;
-}
-<style>
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #f3f5ef;
-    color: #26352b;
-    line-height: 1.6;
-    position: relative;
-    isolation: isolate;
-  }
-
-  .hero-background {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 480px;
-    background:
-      linear-gradient(rgba(20, 45, 28, 0.35), rgba(20, 45, 28, 0.35)),
-      url("foret.jpeg") center / cover no-repeat;
-    z-index: -1;
-  }
-
-  * {
+  <style>
     * {
       box-sizing: border-box;
     }
@@ -69,10 +17,23 @@ body > :not(.hero-background) {
       background: #f3f5ef;
       color: #26352b;
       line-height: 1.6;
-      
+      position: relative;
+      isolation: isolate;
     }
-    <div class="hero-background">
-</div>
+
+    /* Imagen de fondo de la portada */
+    .hero-background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 480px;
+      background:
+        linear-gradient(rgba(20, 45, 28, 0.40), rgba(20, 45, 28, 0.40)),
+        url("foret.jpeg") center / cover no-repeat;
+      z-index: 0;
+      pointer-events: none;
+    }
 
     header {
       background: #203d2d;
@@ -99,18 +60,19 @@ body > :not(.hero-background) {
       display: block;
       margin: 18px auto;
     }
+
     .menu {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 28px;
-  padding: 15px 20px;
-  background: #e5ebdf;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  margin-bottom: 20px;
-}
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding: 15px 20px;
+      background: #e5ebdf;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      margin-bottom: 20px;
+    }
 
 .menu a {
   color: #203d2d;
