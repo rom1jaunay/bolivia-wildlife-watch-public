@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mapa colaborativo de observaciones sobre la fauna silvestre en Bolivia.">
+  <title>Mapa de observaciones | Alerta Fauna Bolivia</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: inherit;
+    }
+
+    .map-container {
+      width: 100%;
+      height: 600px;
+      border: 0;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+  </style>
+</head>
+
+<body>
+<div class="hero-background"></div>
+
+<header id="inicio">
+  <img src="logo-afb.png" alt="Logo Alerta Fauna Bolivia" class="logo">
+  <h1>ALERTA FAUNA BOLIVIA</h1>
+  <p>Observación y protección de la fauna silvestre</p>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Inicio</a>
+  <a href="mapa.html">Mapa</a>
+  <a href="alertar.html">Alertar</a>
+  <a href="sensibilizacion.html">Sensibilización</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+
+  <section class="intro">
+    <p class="eyebrow">OBSERVACIÓN CIUDADANA</p>
+    <h2>Mapa de observaciones</h2>
+
+    <p>
+      Explora el mapa colaborativo de Alerta Fauna Bolivia.
+      En él se reúnen observaciones relacionadas con la fauna
+      silvestre y las situaciones que pueden ponerla en peligro.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>Explorar el mapa</h2>
+
+    <div class="map-container">
+      <iframe
+        src="https://umap.hotosm.org/en/map/bolivia-wildlife-watch-observacion-y-proteccion-de_9567"
+        title="Mapa colaborativo de Alerta Fauna Bolivia"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+
+    <p>
+      Si el mapa no se visualiza correctamente, puedes abrirlo
+      directamente en uMap.
+    </p>
+
+    <div class="buttons">
+      <a class="button"
+         href="https://umap.hotosm.org/en/map/bolivia-wildlife-watch-observacion-y-proteccion-de_9567"
+         target="_blank" rel="noopener">
+        Abrir mapa completo
+      </a>
+
+      <a class="button secondary" href="alertar.html">
+        Enviar una observación
+      </a>
+    </div>
+  </section>
+
+  <section class="language">
+    <h2>Sobre las observaciones</h2>
+
+    <p>
+      El mapa permite visualizar información recopilada mediante
+      la participación ciudadana. Estas observaciones pueden ayudar
+      a documentar situaciones que afectan a los animales silvestres
+      en Bolivia.
+    </p>
+
+    <h3>Confidencialidad y protección</h3>
+
+    <p>
+      Las ubicaciones públicas pueden estar desplazadas
+      intencionalmente. Por este motivo, los puntos del mapa
+      no deben interpretarse como las ubicaciones geográficas
+      exactas de los animales o de las situaciones reportadas.
+    </p>
+
+    <p>
+      La información sensible se mantiene confidencial para
+      proteger a los animales y a las personas participantes.
+    </p>
+  </section>
+
+</main>
+</body>
+</html>
