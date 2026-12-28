@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Información y sensibilización sobre la fauna silvestre, sus amenazas y su protección en Bolivia.">
+  <title>Sensibilización | Alerta Fauna Bolivia</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5ef;
+      color: #26352b;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    .hero-background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 480px;
+      background:
+        linear-gradient(rgba(10, 25, 15, 0.60), rgba(10, 25, 15, 0.60)),
+        url("foret.jpeg") center / cover no-repeat;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    header {
+      background: transparent;
+      color: white;
+      text-align: center;
+      padding: 22px 18px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      color: #d7e4d7;
+    }
+
+    .logo {
+      width: 220px;
+      max-width: 80%;
+      height: auto;
+      display: block;
+      margin: 18px auto;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding: 15px 20px;
+      background: #e5ebdf;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      margin-bottom: 20px;
+    }
+
+    .menu a {
+      color: #203d2d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .menu a:hover {
+      color: #659C25;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 800px;
+      margin: -50px auto 45px;
+      padding: 15px 25px;
+      color: white;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 12px;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
+    }
+
+    .intro h2 {
+      color: #ffffff;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px #000000;
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+
+    .intro p {
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: bold;
+      line-height: 1.8;
+      text-shadow: 2px 2px 7px #000000;
+      max-width: 680px;
+      margin: 18px auto;
+    }
+
+    .eyebrow {
+      color: #a16b37;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .language {
+      background: white;
+      padding: 32px;
+      margin: 28px 0;
+      border-radius: 10px;
+      border-left: 5px solid #386c48;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    }
+
+    .language h2 {
+      color: #315b3e;
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    .language h3 {
+      color: #a16b37;
+      margin-top: 25px;
+    }
+
+    .project-image {
+      display: block;
+      width: 100%;
+      max-width: 350px;
+      height: auto;
+      margin: 20px auto;
+      border-radius: 10px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      color: white;
+      background: #386c48;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .button.secondary {
+      background: #a16b37;
+    }
+
+    .button:hover {
+      opacity: 1;
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .notice {
+      background: #f3f5ef;
+      border-left: 4px solid #a16b37;
+      padding: 16px 20px;
+      margin: 20px 0;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #203d2d;
+      color: #d7e4d7;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .menu {
+        gap: 14px;
+        padding: 12px;
+      }
+
+      .menu a {
+        font-size: 14px;
+      }
+
+      header h1 {
+        font-size: 24px;
+      }
+
+      .language {
+        padding: 22px;
+      }
+
+      .intro h2 {
+        font-size: 26px;
+      }
+
+      .intro p {
+        font-size: 16px;
+      }
+
+      .buttons {
+        flex-direction: column;
+      }
+
+      .button {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="hero-background"></div>
+
+<header>
+  <img src="logo-afb.png" alt="Logo Alerta Fauna Bolivia" class="logo">
+  <h1>ALERTA FAUNA BOLIVIA</h1>
+  <p>Observación y protección de la fauna silvestre</p>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Inicio</a>
+  <a href="mapa.html">Mapa</a>
+  <a href="alertar.html">Alertar</a>
+  <a href="sensibilizacion.html">Sensibilización</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+
+  <section class="intro">
+    <p class="eyebrow">CONOCER PARA PROTEGER</p>
+    <h2>La protección de la fauna comienza con el conocimiento</h2>
+    <p>
+      Bolivia alberga una extraordinaria diversidad de animales y ecosistemas.
+      Conocer esta riqueza natural es fundamental para comprender las amenazas
+      que la afectan y contribuir a su conservación.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>La riqueza de la fauna silvestre de Bolivia</h2>
+
+    <p>
+      Bolivia es uno de los países con mayor diversidad biológica de América del Sur.
+      Sus distintos ecosistemas albergan una gran variedad de mamíferos, aves,
+      reptiles, anfibios e invertebrados.
+    </p>
+
+    <p>
+      Desde la Amazonía y los bosques tropicales hasta los Andes, los valles,
+      los humedales y el Gran Chaco, cada región posee comunidades animales
+      adaptadas a sus condiciones ambientales.
+    </p>
+
+    <p>
+      Esta diversidad constituye un patrimonio natural de gran valor,
+      indispensable para el funcionamiento de los ecosistemas.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>Las principales amenazas</h2>
+
+    <h3>Tráfico y comercio ilegal</h3>
+    <p>
+      La captura y comercialización de animales silvestres pueden provocar
+      el declive de poblaciones naturales. Los animales pueden ser vendidos
+      como mascotas, utilizados para entretenimiento o comercializados por
+      sus pieles, plumas y otras partes del cuerpo.
+    </p>
+
+    <h3>Captura y extracción del medio natural</h3>
+    <p>
+      La extracción de animales de su hábitat altera las poblaciones naturales
+      y puede afectar la reproducción y el equilibrio de los ecosistemas.
+    </p>
+
+    <h3>Pérdida y fragmentación de hábitats</h3>
+    <p>
+      La deforestación, la expansión agrícola, los incendios y determinadas
+      infraestructuras pueden reducir o fragmentar los espacios naturales
+      necesarios para la supervivencia de numerosas especies.
+    </p>
+
+    <h3>Explotación y maltrato</h3>
+    <p>
+      La utilización de animales silvestres para espectáculos, fotografías,
+      actividades turísticas inadecuadas o como animales de compañía puede
+      generar estrés, lesiones y condiciones de vida incompatibles con
+      sus necesidades biológicas.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>¿Por qué proteger a los animales silvestres?</h2>
+
+    <p>
+      Cada especie desempeña una o varias funciones dentro de su ecosistema.
+      La desaparición de determinadas especies puede alterar las relaciones
+      ecológicas y afectar a muchas otras formas de vida.
+    </p>
+
+    <ul>
+      <li>Los polinizadores contribuyen a la reproducción de numerosas plantas.</li>
+      <li>Los dispersores de semillas favorecen la regeneración de los bosques.</li>
+      <li>Los depredadores participan en la regulación de las poblaciones animales.</li>
+      <li>Los carroñeros contribuyen al reciclaje de materia orgánica.</li>
+    </ul>
+
+    <p>
+      Proteger la fauna silvestre también significa preservar los ecosistemas
+      y los procesos naturales de los que depende la biodiversidad.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>¿Cómo puedes contribuir a su protección?</h2>
+
+    <h3>Informarse y sensibilizar</h3>
+    <p>
+      Comprender las amenazas que afectan a la fauna permite tomar decisiones
+      más responsables y compartir información fiable con otras personas.
+    </p>
+
+    <h3>No comprar animales silvestres</h3>
+    <p>
+      Evitar la compra de animales silvestres y de productos procedentes de
+      su explotación contribuye a no alimentar la demanda comercial.
+    </p>
+
+    <h3>Observar sin intervenir</h3>
+    <p>
+      Durante una observación en la naturaleza, es importante mantener una
+      distancia adecuada, no alimentar a los animales y evitar perturbar
+      su comportamiento.
+    </p>
+
+    <h3>Alertar sobre situaciones preocupantes</h3>
+    <p>
+      Si observas una posible situación de tráfico, comercio, captura o
+      maltrato, puedes compartir la información con Alerta Fauna Bolivia.
+    </p>
+
+    <div class="buttons">
+      <a class="button" href="alertar.html">Enviar una alerta</a>
+      <a class="button secondary" href="mapa.html">Consultar el mapa</a>
+    </div>
+  </section>
+
+  <section class="language">
+    <h2>Observar, documentar y respetar</h2>
+
+    <div class="notice">
+      La observación de animales silvestres debe realizarse siempre respetando
+      su comportamiento, su hábitat y su tranquilidad.
+    </div>
+
+    <p>
+      No intentes capturar, manipular, alimentar o trasladar animales silvestres.
+      No te acerques a personas implicadas en actividades sospechosas ni te
+      expongas a situaciones peligrosas para obtener información.
+    </p>
+
+    <p>
+      Una observación responsable puede aportar información valiosa sin
+      perturbar a los animales ni poner a nadie en riesgo.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>Una responsabilidad compartida</h2>
+
+    <p>
+      La conservación de la fauna silvestre requiere la participación de
+      instituciones, organizaciones, comunidades locales, investigadores
+      y ciudadanos.
+    </p>
+
+    <p>
+      Alerta Fauna Bolivia busca contribuir a este esfuerzo mediante la
+      información, la documentación de observaciones y la sensibilización
+      ciudadana.
+    </p>
+
+    <p>
+      Cada persona puede contribuir a construir una sociedad más consciente
+      y respetuosa de la biodiversidad.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Alerta Fauna Bolivia — Observación y protección de la fauna silvestre
+</footer>
+
+</body>
+</html>
