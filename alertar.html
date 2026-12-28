@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Formulario ciudadano para alertar sobre situaciones que afectan a la fauna silvestre en Bolivia.">
+  <title>Alertar | Alerta Fauna Bolivia</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f5ef;
+      color: #26352b;
+      line-height: 1.6;
+      position: relative;
+    }
+
+    .hero-background {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 480px;
+      background:
+        linear-gradient(rgba(10, 25, 15, 0.60), rgba(10, 25, 15, 0.60)),
+        url("foret.jpeg") center / cover no-repeat;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    header {
+      background: transparent;
+      color: white;
+      text-align: center;
+      padding: 22px 18px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 30px;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      color: #d7e4d7;
+    }
+
+    .logo {
+      width: 220px;
+      max-width: 80%;
+      height: auto;
+      display: block;
+      margin: 18px auto;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding: 15px 20px;
+      background: #e5ebdf;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      margin-bottom: 20px;
+    }
+
+    .menu a {
+      color: #203d2d;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .menu a:hover {
+      color: #659C25;
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    .intro {
+      text-align: center;
+      max-width: 800px;
+      margin: -50px auto 45px;
+      padding: 15px 25px;
+      color: white;
+      background: rgba(0, 0, 0, 0.25);
+      border-radius: 12px;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9);
+    }
+
+    .intro h2 {
+      color: #ffffff;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 6px #000000;
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+
+    .intro p {
+      color: #ffffff;
+      font-size: 19px;
+      font-weight: bold;
+      line-height: 1.8;
+      text-shadow: 2px 2px 7px #000000;
+      max-width: 680px;
+      margin: 18px auto;
+    }
+
+    .eyebrow {
+      color: #a16b37;
+      font-size: 13px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .language {
+      background: white;
+      padding: 32px;
+      margin: 28px 0;
+      border-radius: 10px;
+      border-left: 5px solid #386c48;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    }
+
+    .language h2 {
+      color: #315b3e;
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    .language h3 {
+      color: #a16b37;
+      margin-top: 25px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin: 30px 0;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      color: white;
+      background: #386c48;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .button.secondary {
+      background: #a16b37;
+    }
+
+    .button:hover {
+      opacity: 1;
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .form-container {
+      width: 100%;
+      height: 950px;
+      border-radius: 10px;
+      overflow: hidden;
+      background: #e5ebdf;
+      margin-top: 20px;
+    }
+
+    .form-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .notice {
+      background: #f3f5ef;
+      border-left: 4px solid #a16b37;
+      padding: 16px 20px;
+      margin: 20px 0;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #203d2d;
+      color: #d7e4d7;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .menu {
+        gap: 14px;
+        padding: 12px;
+      }
+
+      .menu a {
+        font-size: 14px;
+      }
+
+      header h1 {
+        font-size: 24px;
+      }
+
+      .form-container {
+        height: 1100px;
+      }
+
+      .language {
+        padding: 22px;
+      }
+
+      .intro h2 {
+        font-size: 26px;
+      }
+
+      .intro p {
+        font-size: 16px;
+      }
+
+      .buttons {
+        flex-direction: column;
+      }
+
+      .button {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="hero-background"></div>
+
+<header>
+  <img src="logo-afb.png" alt="Logo Alerta Fauna Bolivia" class="logo">
+  <h1>ALERTA FAUNA BOLIVIA</h1>
+  <p>Observación y protección de la fauna silvestre</p>
+</header>
+
+<nav class="menu">
+  <a href="index.html">Inicio</a>
+  <a href="mapa.html">Mapa</a>
+  <a href="alertar.html">Alertar</a>
+  <a href="sensibilizacion.html">Sensibilización</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+
+  <section class="intro">
+    <p class="eyebrow">PARTICIPACIÓN CIUDADANA</p>
+    <h2>Alertar para proteger la fauna silvestre</h2>
+    <p>
+      La información ciudadana puede contribuir a identificar y visibilizar
+      situaciones que ponen en peligro a los animales silvestres en Bolivia.
+    </p>
+    <p>
+      Si has observado una situación preocupante, puedes compartir la
+      información a través de este formulario.
+    </p>
+  </section>
+
+  <section class="language">
+    <h2>¿Qué situaciones puedes alertar?</h2>
+
+    <p>
+      Alerta Fauna Bolivia recopila información sobre situaciones que pueden
+      afectar a la fauna silvestre, entre ellas:
+    </p>
+
+    <ul>
+      <li>Tráfico y comercio ilegal de animales silvestres.</li>
+      <li>Venta o intercambio de ejemplares y productos derivados.</li>
+      <li>Captura, caza o extracción de animales de su entorno natural.</li>
+      <li>Tenencia o posesión de fauna silvestre en condiciones inadecuadas.</li>
+      <li>Explotación, maltrato o abandono de animales.</li>
+      <li>Otras situaciones que puedan representar una amenaza para la fauna.</li>
+    </ul>
+  </section>
+
+  <section class="language">
+    <h2>Formulario de alerta</h2>
+
+    <p>
+      Comparte los datos de tu observación con la mayor precisión posible.
+      Puedes aportar una descripción de los hechos, la ubicación aproximada,
+      la fecha y otros elementos que ayuden a comprender la situación.
+    </p>
+
+    <div class="notice">
+      <strong>Importante:</strong>
+      No es necesario que te acerques a las personas implicadas ni que
+      intervengas directamente. Prioriza siempre tu seguridad y la de los animales.
+    </div>
+
+    <div class="form-container">
+      <iframe
+        src="https://ee.kobotoolbox.org/x/Mi2jENnX"
+        title="Formulario de alerta de Alerta Fauna Bolivia"
+        loading="lazy">
+      </iframe>
+    </div>
+
+    <div class="buttons">
+      <a class="button secondary"
+         href="https://ee.kobotoolbox.org/x/Mi2jENnX"
+         target="_blank"
+         rel="noopener noreferrer">
+        Abrir el formulario directamente
+      </a>
+    </div>
+  </section>
+
+  <section class="language">
+    <h2>Recomendaciones para realizar una alerta</h2>
+
+    <ul>
+      <li>Describe únicamente lo que has observado o lo que puedes documentar.</li>
+      <li>Indica la fecha y la ubicación aproximada de los hechos.</li>
+      <li>Adjunta fotografías u otros elementos si dispones de ellos y puedes compartirlos de forma segura.</li>
+      <li>No te expongas a situaciones peligrosas para obtener información.</li>
+      <li>No manipules, captures ni intentes trasladar animales silvestres.</li>
+      <li>No difundas públicamente datos personales ni información sensible.</li>
+    </ul>
+  </section>
+
+  <section class="language">
+    <h2>¿Qué ocurre con la información recibida?</h2>
+
+    <p>
+      La información compartida contribuye a documentar observaciones y a
+      comprender mejor las amenazas que afectan a la fauna silvestre en Bolivia.
+    </p>
+
+    <p>
+      Alerta Fauna Bolivia es una iniciativa ciudadana independiente.
+      No es una autoridad oficial, no realiza investigaciones policiales
+      y no sustituye los canales oficiales de denuncia.
+    </p>
+
+    <p>
+      Cuando corresponda, la información podrá ser examinada y comunicada
+      a los organismos competentes.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  Alerta Fauna Bolivia — Observación y protección de la fauna silvestre
+</footer>
+
+</body>
+</html>
